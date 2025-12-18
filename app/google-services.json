@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1028077834246",
+    "project_id": "knottifire",
+    "storage_bucket": "knottifire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028077834246:android:0904210a850aa7d8473387",
+        "android_client_info": {
+          "package_name": "io.github.utkarshvishnoi.knottifire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1Mjcqhju62XzxE3H60qiYyvw_xiLGTlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

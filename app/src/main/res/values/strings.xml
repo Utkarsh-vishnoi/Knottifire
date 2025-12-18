@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Knottifire</string>
+    <string name="notification_channel_name">Knottifire Notifications</string>
+    <string name="service_channel_name">Knottifire Service</string>
+</resources>
